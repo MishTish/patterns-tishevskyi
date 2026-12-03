@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>patterns</groupId>
+    <artifactId>patterns-course</artifactId>
+    <version>1.0</version>
+    <packaging>pom</packaging>
+
+    <properties>
+        <maven.compiler.release>17</maven.compiler.release>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    </properties>
+
+    <modules>
+        <module>practice-8</module>
+        <module>practice-9</module>
+        <module>practice-10</module>
+        <module>practice-11</module>
+        <module>practice-12</module>
+        <module>practice-13</module>
+        <module>practice-14</module>
+        <module>practice-15</module>
+        <module>practice-16</module>
+        <module>practice-17</module>
+        <module>practice-18</module>
+        <module>practice-19</module>
+        <module>practice-20</module>
+        <module>practice-21</module>
+        <module>practice-22</module>
+        <module>practice-23</module>
+        <module>practice-24</module>
+        <module>practice-25</module>
+        <module>practice-26</module>
+        <module>practice-27</module>
+    </modules>
+
+    <dependencies>
+        <dependency>
+            <groupId>org.junit.jupiter</groupId>
+            <artifactId>junit-jupiter</artifactId>
+            <version>5.10.2</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-surefire-plugin</artifactId>
+                <version>3.2.5</version>
+            </plugin>
+        </plugins>
+    </build>
+</project>
