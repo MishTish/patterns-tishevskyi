@@ -39,6 +39,6 @@ replay_pid*
 Thumbs.db
 
 # Word temporary
-~$*.doc*
-~$*.dot*
-Backup of *.doc*
+**/~$*.doc*
+**/~$*.dot*
+**/Backup of *.doc*
