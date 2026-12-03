@@ -3,7 +3,7 @@ package patterns.factorymethod;
 import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.*;
 
-class DeliveryServiceTest {
+class FactoryMethodTest {
     @Test void courierServiceCreatesCourierDelivery() {
         assertEquals("Доставщик доставляє A1", new CourierDeliveryService().deliver("A1"));
     }

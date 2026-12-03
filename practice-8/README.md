@@ -21,3 +21,5 @@ classDiagram
     CourierDeliveryService ..> CourierDelivery : створює
     LockerDeliveryService ..> LockerDelivery : створює
 ```
+
+Ролі: Product = `Delivery`; ConcreteProducts = `CourierDelivery`, `LockerDelivery`; Creator = `DeliveryService`; ConcreteCreators = `CourierDeliveryService`, `LockerDeliveryService`.
