@@ -9,12 +9,12 @@ DONE
 
 - [x] practice-10 (Builder)
 
+- [x] practice-11 (Prototype)
+
+- [x] practice-12 (Singleton)
+
 TODO
 ----
-- [ ] practice-11 (Prototype)
-
-- [ ] practice-12 (Singleton)
-
 - [ ] practice-13 (Adapter)
 
 - [ ] practice-14 (Decorator)
