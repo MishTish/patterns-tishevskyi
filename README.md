@@ -39,10 +39,10 @@ DONE
 
 - [x] practice-25 (Mediator)
 
+- [x] practice-26 (Visitor)
+
 TODO
 ----
-- [ ] practice-26 (Visitor)
-
 - [ ] practice-27 (Revisit)
 
 
