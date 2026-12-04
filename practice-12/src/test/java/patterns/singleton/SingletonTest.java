@@ -4,6 +4,7 @@ import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.*;
 
 import java.util.*;
+
 class SingletonTest {
     @Test void usesInjectedConfigInsteadOfGlobal() {
         ReportService service = new ReportService(() -> "test"); // фейк через lambda
