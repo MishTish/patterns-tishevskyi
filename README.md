@@ -30,12 +30,11 @@ DONE
 - [x] practice-20 (State)
 
 - [x] practice-21 (Template Method)
+
+- [x] practice-22 (Command)
+
 TODO
 ----
-
-
-- [ ] practice-22 (Command)
-
 - [ ] practice-23 (Iterator)
 
 - [ ] practice-24 (Chain of Responsibility)
