@@ -27,10 +27,10 @@ DONE
 
 - [x] practice-19 (Strategy)
 
+- [x] practice-20 (State)
+
 TODO
 ----
-- [ ] practice-20 (State)
-
 - [ ] practice-21 (Template Method)
 
 - [ ] practice-22 (Command)
