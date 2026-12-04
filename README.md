@@ -19,10 +19,10 @@ DONE
 
 - [x] practice-15 (Facade)
 
+- [x] practice-16 (Composite)
+
 TODO
 ----
-- [ ] practice-16 (Composite)
-
 - [ ] practice-17 (Proxy)
 
 - [ ] practice-18 (Observer)
