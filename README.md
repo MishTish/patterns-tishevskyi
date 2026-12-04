@@ -41,8 +41,4 @@ DONE
 
 - [x] practice-26 (Visitor)
 
-TODO
-----
-- [ ] practice-27 (Revisit)
-
-
+- [x] practice-27 (Revisit)
