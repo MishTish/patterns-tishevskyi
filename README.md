@@ -21,10 +21,10 @@ DONE
 
 - [x] practice-16 (Composite)
 
+- [x] practice-17 (Proxy)
+
 TODO
 ----
-- [ ] practice-17 (Proxy)
-
 - [ ] practice-18 (Observer)
 
 - [ ] practice-19 (Strategy)
