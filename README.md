@@ -3,9 +3,9 @@
 ====================================
 DONE
 ----
-- [x] practice-8 (FactoryMethod)
+- [x] practice-08 (FactoryMethod)
 
-- [x] practice-9 (AbstractFactory)
+- [x] practice-09 (AbstractFactory)
 
 - [x] practice-10 (Builder)
 
