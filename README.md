@@ -7,10 +7,10 @@ DONE
 
 - [x] practice-9 (AbstractFactory)
 
+- [x] practice-10 (Builder)
+
 TODO
 ----
-- [ ] practice-10 (Builder)
-
 - [ ] practice-11 (Prototype)
 
 - [ ] practice-12 (Singleton)
