@@ -29,9 +29,10 @@ DONE
 
 - [x] practice-20 (State)
 
+- [x] practice-21 (Template Method)
 TODO
 ----
-- [ ] practice-21 (Template Method)
+
 
 - [ ] practice-22 (Command)
 
