@@ -17,10 +17,10 @@ DONE
 
 - [x] practice-14 (Decorator)
 
+- [x] practice-15 (Facade)
+
 TODO
 ----
-- [ ] practice-15 (Facade)
-
 - [ ] practice-16 (Composite)
 
 - [ ] practice-17 (Proxy)

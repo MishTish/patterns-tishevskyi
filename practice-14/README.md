@@ -17,6 +17,6 @@ classDiagram
     NotifierDecorator <|-- PrefixNotifier
     NotifierDecorator <|-- UppercaseNotifier
     NotifierDecorator <|-- CountingNotifier
-    NotifierDecorator o-- Notifier : wraps
+    NotifierDecorator o-- Notifier : обгортує
 ```
 Ролі: Component = `Notifier`; ConcreteComponent = `BasicNotifier`; Decorator = `NotifierDecorator`; ConcreteDecorators = `PrefixNotifier`, `UppercaseNotifier`, `CountingNotifier`.
