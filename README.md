@@ -32,11 +32,11 @@ DONE
 - [x] practice-21 (Template Method)
 
 - [x] practice-22 (Command)
-
+- 
+- [x] practice-23 (Iterator)
+- 
 TODO
 ----
-- [ ] practice-23 (Iterator)
-
 - [ ] practice-24 (Chain of Responsibility)
 
 - [ ] practice-25 (Mediator)
