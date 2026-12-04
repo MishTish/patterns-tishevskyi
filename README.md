@@ -15,10 +15,10 @@ DONE
 
 - [x] practice-13 (Adapter)
 
+- [x] practice-14 (Decorator)
+
 TODO
 ----
-- [ ] practice-14 (Decorator)
-
 - [ ] practice-15 (Facade)
 
 - [ ] practice-16 (Composite)
