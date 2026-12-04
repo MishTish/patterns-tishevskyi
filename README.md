@@ -23,10 +23,10 @@ DONE
 
 - [x] practice-17 (Proxy)
 
+- [x] practice-18 (Observer)
+
 TODO
 ----
-- [ ] practice-18 (Observer)
-
 - [ ] practice-19 (Strategy)
 
 - [ ] practice-20 (State)
