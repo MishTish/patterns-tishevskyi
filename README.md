@@ -25,10 +25,10 @@ DONE
 
 - [x] practice-18 (Observer)
 
+- [x] practice-19 (Strategy)
+
 TODO
 ----
-- [ ] practice-19 (Strategy)
-
 - [ ] practice-20 (State)
 
 - [ ] practice-21 (Template Method)
