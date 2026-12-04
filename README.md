@@ -13,10 +13,10 @@ DONE
 
 - [x] practice-12 (Singleton)
 
+- [x] practice-13 (Adapter)
+
 TODO
 ----
-- [ ] practice-13 (Adapter)
-
 - [ ] practice-14 (Decorator)
 
 - [ ] practice-15 (Facade)
